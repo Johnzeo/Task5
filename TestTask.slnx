@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path=".dockerignore" />
+    <File Path=".env" />
+    <File Path="docker-compose.yml" />
+    <File Path="Dockerfile" />
+    <File Path="Dockerfile.enrichment" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="TestTask.Api/TestTask.Api.csproj" />
+  <Project Path="TestTask.Core/TestTask.Core.csproj" />
+  <Project Path="TestTask.Enrichment/TestTask.Enrichment.csproj" Id="48d959ff-6d3a-4962-a3fc-86b7a5c55798" />
+  <Project Path="TestTask.Infrastructure/TestTask.Infrastructure.csproj" />
+  <Project Path="TestTask.Recorder/TestTask.Recorder.csproj" />
+</Solution>

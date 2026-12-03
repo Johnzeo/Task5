@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+browser-profile/
+videos/
+results.json
+*.log
+debug-before-add-to-cart.png
